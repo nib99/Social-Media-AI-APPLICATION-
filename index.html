@@ -1,0 +1,2424 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💰 Money-Making Social Media AI Studio - Turn Content Into Cash</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    .gradient-money {
+      background: linear-gradient(135deg, #2ecc71 0%, #27ae60 50%, #f39c12 100%);
+    }
+
+    .gradient-premium {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    }
+
+    .gradient-gold {
+      background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    }
+
+    .card {
+      background: white;
+      border-radius: 1rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .money-badge {
+      background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 4px 15px rgba(46, 204, 113, 0.4);
+      animation: pulse-money 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-money {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    .btn-money {
+      background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+      color: white;
+      padding: 0.875rem 2rem;
+      border-radius: 0.75rem;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      font-size: 1.125rem;
+      box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+    }
+
+    .btn-money:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(46, 204, 113, 0.5);
+    }
+
+    .btn-money:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-premium {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-premium:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(240, 147, 251, 0.5);
+    }
+
+    .earnings-card {
+      background: linear-gradient(135deg, #2ecc7110 0%, #27ae6010 100%);
+      border: 3px solid #2ecc71;
+      border-radius: 1rem;
+      padding: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .earnings-card::before {
+      content: '💰';
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      font-size: 120px;
+      opacity: 0.1;
+    }
+
+    .revenue-number {
+      font-size: 2.5rem;
+      font-weight: 900;
+      background: linear-gradient(135deg, #2ecc71 0%, #f39c12 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .viral-score {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.875rem;
+    }
+
+    .viral-high {
+      background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+      color: white;
+      box-shadow: 0 4px 15px rgba(231, 76, 60, 0.4);
+    }
+
+    .viral-medium {
+      background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+      color: white;
+      box-shadow: 0 4px 15px rgba(243, 156, 18, 0.4);
+    }
+
+    .viral-good {
+      background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+      color: white;
+      box-shadow: 0 4px 15px rgba(46, 204, 113, 0.4);
+    }
+
+    .platform-btn {
+      padding: 1rem;
+      border-radius: 0.75rem;
+      border: 3px solid #e5e7eb;
+      background: white;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+
+    .platform-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .platform-btn.active {
+      border-color: #2ecc71;
+      background: linear-gradient(135deg, #2ecc7110 0%, #27ae6010 100%);
+    }
+
+    .tone-btn {
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      border: 2px solid #e5e7eb;
+      background: white;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 0.875rem;
+    }
+
+    .tone-btn.active {
+      border-color: #2ecc71;
+      background: #2ecc71;
+      color: white;
+    }
+
+    .input-field {
+      width: 100%;
+      padding: 0.875rem;
+      border: 2px solid #e5e7eb;
+      border-radius: 0.75rem;
+      transition: border-color 0.3s ease;
+      font-size: 1rem;
+    }
+
+    .input-field:focus {
+      outline: none;
+      border-color: #2ecc71;
+      box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.1);
+    }
+
+    .generated-content {
+      background: linear-gradient(135deg, #2ecc7110 0%, #27ae6010 100%);
+      border-left: 4px solid #2ecc71;
+      padding: 1.5rem;
+      border-radius: 0.5rem;
+    }
+
+    .tab {
+      padding: 0.875rem 1.5rem;
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      transition: all 0.3s ease;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .tab.active {
+      border-bottom-color: #2ecc71;
+      color: #2ecc71;
+    }
+
+    .toast {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 1rem 1.5rem;
+      border-radius: 0.75rem;
+      color: white;
+      font-weight: 600;
+      z-index: 2000;
+      transform: translateX(400px);
+      transition: transform 0.3s ease;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .toast.show {
+      transform: translateX(0);
+    }
+
+    .toast.success { background: #2ecc71; }
+    .toast.error { background: #ef4444; }
+    .toast.info { background: #3b82f6; }
+
+    .loader {
+      border: 3px solid rgba(46, 204, 113, 0.2);
+      border-top: 3px solid #2ecc71;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      animation: spin 1s linear infinite;
+      display: inline-block;
+      margin-right: 8px;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .brand-match-bar {
+      height: 8px;
+      background: #e5e7eb;
+      border-radius: 9999px;
+      overflow: hidden;
+      margin-top: 0.5rem;
+    }
+
+    .brand-match-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #2ecc71 0%, #f39c12 100%);
+      transition: width 0.5s ease;
+    }
+
+    .affiliate-box {
+      background: linear-gradient(135deg, #3498db10 0%, #2980b910 100%);
+      border: 2px dashed #3498db;
+      border-radius: 0.75rem;
+      padding: 1rem;
+      margin-top: 1rem;
+    }
+
+    .money-rain {
+      animation: float-money 3s ease-in-out infinite;
+    }
+
+    @keyframes float-money {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(5deg); }
+    }
+
+    .stat-card {
+      background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      text-align: center;
+      border: 2px solid #e9ecef;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, #2ecc71, #f39c12);
+    }
+
+    .earnings-history {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .payment-method {
+      background: white;
+      border: 2px solid #e5e7eb;
+      border-radius: 0.75rem;
+      padding: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .payment-method:hover {
+      border-color: #2ecc71;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(46, 204, 113, 0.2);
+    }
+
+    .payment-method.active {
+      border-color: #2ecc71;
+      background: linear-gradient(135deg, #2ecc7110 0%, #27ae6010 100%);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+ </head>
+ <body class="h-full bg-gradient-to-br from-green-50 to-yellow-50">
+  <div class="h-full w-full flex flex-col overflow-auto"><!-- Header -->
+   <header class="gradient-money text-white py-8 shadow-2xl">
+    <div class="container mx-auto px-4">
+     <div class="flex items-center justify-center space-x-4">
+      <div class="text-5xl money-rain">
+       💰
+      </div>
+      <div class="text-center">
+       <div class="flex items-center justify-center gap-3 mb-2">
+        <h1 id="app-title" class="text-4xl font-black">💰 Money-Making Social Media AI</h1><span class="text-3xl animate-bounce">🇪🇹</span>
+       </div>
+       <p id="app-tagline" class="text-lg text-green-100 font-semibold">Turn Content Into Cash - East Africa Edition</p>
+       <div class="mt-3 flex items-center justify-center gap-3 flex-wrap"><span class="money-badge"> <span class="text-xl">💎</span> MONEY-MAKING AI </span> <span class="money-badge"> <span class="text-xl">🚀</span> PREMIUM EDITION </span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </header><!-- Main Content -->
+   <main class="flex-1 container mx-auto px-4 py-8"><!-- Tabs -->
+    <div class="flex justify-center space-x-2 md:space-x-4 mb-8 border-b-2 border-gray-200 flex-wrap">
+     <div class="tab active" onclick="showTab('create')">
+      💰 Generate Money
+     </div>
+     <div class="tab" onclick="showTab('guide')">
+      🚀 Start Earning Guide
+     </div>
+     <div class="tab" onclick="showTab('earnings')">
+      📊 Revenue Calculator
+     </div>
+     <div class="tab" onclick="showTab('brand')">
+      🤝 Brand Deals
+     </div>
+     <div class="tab" onclick="showTab('video')">
+      🎬 Video Scripts
+     </div>
+     <div class="tab" onclick="showTab('saved')">
+      💾 My Content
+     </div>
+     <div class="tab" onclick="showTab('payments')">
+      💳 Payment Setup
+     </div>
+    </div><!-- Start Earning Guide Tab -->
+    <div id="guide-tab" class="tab-content" style="display: none;">
+     <div class="max-w-4xl mx-auto"><!-- Hero Section -->
+      <div class="earnings-card mb-8 text-center">
+       <h2 class="text-4xl font-black text-gray-800 mb-3">🚀 Your Complete Money-Making Roadmap</h2>
+       <p class="text-xl text-gray-700">Follow these 5 steps to start earning from your social media TODAY!</p>
+      </div><!-- Step 1 -->
+      <div class="card p-6 mb-6">
+       <div class="flex items-start gap-4">
+        <div class="text-5xl">
+         1️⃣
+        </div>
+        <div class="flex-1">
+         <h3 class="text-2xl font-bold text-gray-800 mb-3">Choose Your Money-Making Platform</h3>
+         <p class="text-gray-700 mb-4">Start with ONE platform where you already have followers or want to build:</p>
+         <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-4">
+          <div class="bg-green-50 p-4 rounded-lg border-2 border-green-200">
+           <div class="font-bold text-green-800 mb-2">
+            🥇 BEST FOR BEGINNERS:
+           </div>
+           <div class="text-sm space-y-1">
+            <div>
+             📷 <strong>Instagram:</strong> $0.50-$3 per 1K views
+            </div>
+            <div>
+             🎵 <strong>TikTok:</strong> Fastest growth + Creator Fund
+            </div>
+           </div>
+          </div>
+          <div class="bg-blue-50 p-4 rounded-lg border-2 border-blue-200">
+           <div class="font-bold text-blue-800 mb-2">
+            💰 HIGHEST EARNINGS:
+           </div>
+           <div class="text-sm space-y-1">
+            <div>
+             ▶️ <strong>YouTube:</strong> $1-$3 per 1K views
+            </div>
+            <div>
+             💼 <strong>LinkedIn:</strong> $2-$5 per 1K + high-value clients
+            </div>
+           </div>
+          </div>
+         </div>
+         <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4 rounded">
+          <div class="font-bold text-yellow-800 mb-2">
+           💡 PRO TIP:
+          </div>
+          <div class="text-sm text-yellow-900">
+           Don't try to do all platforms at once! Master ONE first, then expand. Focus beats spreading yourself thin.
+          </div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Step 2 -->
+      <div class="card p-6 mb-6">
+       <div class="flex items-start gap-4">
+        <div class="text-5xl">
+         2️⃣
+        </div>
+        <div class="flex-1">
+         <h3 class="text-2xl font-bold text-gray-800 mb-3">Create High-Value Content</h3>
+         <p class="text-gray-700 mb-4">Use this AI tool to generate content that makes money:</p>
+         <div class="space-y-3 mb-4">
+          <div class="flex items-start gap-3 bg-gray-50 p-3 rounded"><span class="text-2xl">✅</span>
+           <div>
+            <div class="font-semibold text-gray-800">
+             Go to "💰 Generate Money" tab
+            </div>
+            <div class="text-sm text-gray-600">
+             Select your platform and create your first post
+            </div>
+           </div>
+          </div>
+          <div class="flex items-start gap-3 bg-gray-50 p-3 rounded"><span class="text-2xl">✅</span>
+           <div>
+            <div class="font-semibold text-gray-800">
+             Choose profitable topics
+            </div>
+            <div class="text-sm text-gray-600">
+             Business, money tips, tech, education = 3x more earnings!
+            </div>
+           </div>
+          </div>
+          <div class="flex items-start gap-3 bg-gray-50 p-3 rounded"><span class="text-2xl">✅</span>
+           <div>
+            <div class="font-semibold text-gray-800">
+             Post consistently
+            </div>
+            <div class="text-sm text-gray-600">
+             TikTok: 3x daily • Instagram: 1x daily • YouTube: 2x weekly
+            </div>
+           </div>
+          </div>
+         </div><button onclick="showTab('create')" class="btn-money w-full"> Create My First Money-Making Post Now! 💰 </button>
+        </div>
+       </div>
+      </div><!-- Step 3 -->
+      <div class="card p-6 mb-6">
+       <div class="flex items-start gap-4">
+        <div class="text-5xl">
+         3️⃣
+        </div>
+        <div class="flex-1">
+         <h3 class="text-2xl font-bold text-gray-800 mb-3">Build Your Audience (Fast!)</h3>
+         <p class="text-gray-700 mb-4">You need followers to make money. Here's how to grow FAST in Ethiopia/East Africa:</p>
+         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+          <div class="bg-purple-50 p-4 rounded-lg">
+           <div class="font-bold text-purple-800 mb-2">
+            🎯 Content Strategy
+           </div>
+           <ul class="text-sm text-purple-900 space-y-1">
+            <li>• Use trending Ethiopian/East African sounds</li>
+            <li>• Add location tags (Addis Ababa, Nairobi, etc.)</li>
+            <li>• Use viral hashtags (#eastafrica #ethiopia)</li>
+            <li>• Hook viewers in first 3 seconds!</li>
+           </ul>
+          </div>
+          <div class="bg-pink-50 p-4 rounded-lg">
+           <div class="font-bold text-pink-800 mb-2">
+            🚀 Growth Hacks
+           </div>
+           <ul class="text-sm text-pink-900 space-y-1">
+            <li>• Engage with 20 accounts daily (like + comment)</li>
+            <li>• Collaborate with other Ethiopian creators</li>
+            <li>• Post when your audience is online (6-9 PM EAT)</li>
+            <li>• Respond to ALL comments in first hour</li>
+           </ul>
+          </div>
+         </div>
+         <div class="bg-green-100 p-4 rounded-lg">
+          <div class="font-bold text-green-800 mb-2">
+           📈 Growth Milestones &amp; Earnings:
+          </div>
+          <div class="text-sm text-green-900 space-y-1">
+           <div>
+            • 1,000 followers = Start pitching local brands (${(50 * ETB_RATE).toFixed(0)}-${(200 * ETB_RATE).toFixed(0)} ETB/post)
+           </div>
+           <div>
+            • 10,000 followers = Qualify for platform monetization ($200-500/month)
+           </div>
+           <div>
+            • 50,000 followers = Full-time income potential ($1,000-3,000/month)
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Step 4 -->
+      <div class="card p-6 mb-6">
+       <div class="flex items-start gap-4">
+        <div class="text-5xl">
+         4️⃣
+        </div>
+        <div class="flex-1">
+         <h3 class="text-2xl font-bold text-gray-800 mb-3">Activate ALL Income Streams</h3>
+         <p class="text-gray-700 mb-4">Don't rely on ONE way to make money. Stack these income sources:</p>
+         <div class="space-y-3">
+          <div class="bg-gradient-to-r from-green-50 to-green-100 p-4 rounded-lg border-l-4 border-green-500">
+           <div class="flex justify-between items-center mb-2">
+            <div class="font-bold text-green-800">
+             💰 Platform Ad Revenue
+            </div>
+            <div class="text-green-700 font-bold">
+             $50-500/month
+            </div>
+           </div>
+           <div class="text-sm text-green-900 mb-2">
+            YouTube AdSense, TikTok Creator Fund, Instagram Reels Bonus
+           </div><button onclick="showTab('earnings')" class="text-xs bg-green-600 text-white px-3 py-1 rounded hover:bg-green-700"> Calculate My Ad Revenue → </button>
+          </div>
+          <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-4 rounded-lg border-l-4 border-blue-500">
+           <div class="flex justify-between items-center mb-2">
+            <div class="font-bold text-blue-800">
+             🤝 Brand Partnerships
+            </div>
+            <div class="text-blue-700 font-bold">
+             $100-2,000/post
+            </div>
+           </div>
+           <div class="text-sm text-blue-900 mb-2">
+            Sponsored posts with Ethiopian &amp; East African brands
+           </div><button onclick="showTab('brand')" class="text-xs bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"> Find Brand Deals → </button>
+          </div>
+          <div class="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-lg border-l-4 border-yellow-500">
+           <div class="flex justify-between items-center mb-2">
+            <div class="font-bold text-yellow-800">
+             🔗 Affiliate Marketing
+            </div>
+            <div class="text-yellow-700 font-bold">
+             5-50% commission
+            </div>
+           </div>
+           <div class="text-sm text-yellow-900 mb-2">
+            Earn when followers buy through your links (Jumia, Amazon, courses)
+           </div>
+           <div class="text-xs text-yellow-800">
+            Enable "Add Affiliate Link Ideas" when generating content!
+           </div>
+          </div>
+          <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 rounded-lg border-l-4 border-purple-500">
+           <div class="flex justify-between items-center mb-2">
+            <div class="font-bold text-purple-800">
+             📚 Sell Your Own Products
+            </div>
+            <div class="text-purple-700 font-bold">
+             $200-5,000/month
+            </div>
+           </div>
+           <div class="text-sm text-purple-900">
+            Digital products, courses, consulting, merchandise
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Step 5 -->
+      <div class="card p-6 mb-6">
+       <div class="flex items-start gap-4">
+        <div class="text-5xl">
+         5️⃣
+        </div>
+        <div class="flex-1">
+         <h3 class="text-2xl font-bold text-gray-800 mb-3">Get Paid (Setup Payment Methods)</h3>
+         <p class="text-gray-700 mb-4">Make sure you can RECEIVE your money!</p>
+         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+          <div class="bg-green-50 p-4 rounded-lg border-2 border-green-300">
+           <div class="font-bold text-green-800 mb-3">
+            🇪🇹 For Ethiopian Brands:
+           </div>
+           <div class="space-y-2 text-sm">
+            <div class="flex items-center gap-2"><span class="text-xl">📱</span>
+             <div>
+              <div class="font-semibold">
+               Telebirr
+              </div>
+              <div class="text-xs text-gray-600">
+               Instant mobile money transfer
+              </div>
+             </div>
+            </div>
+            <div class="flex items-center gap-2"><span class="text-xl">🏦</span>
+             <div>
+              <div class="font-semibold">
+               CBE Birr / Bank Transfer
+              </div>
+              <div class="text-xs text-gray-600">
+               Direct to your bank account
+              </div>
+             </div>
+            </div>
+           </div>
+          </div>
+          <div class="bg-blue-50 p-4 rounded-lg border-2 border-blue-300">
+           <div class="font-bold text-blue-800 mb-3">
+            🌍 For International Payments:
+           </div>
+           <div class="space-y-2 text-sm">
+            <div class="flex items-center gap-2"><span class="text-xl">💰</span>
+             <div>
+              <div class="font-semibold">
+               Western Union
+              </div>
+              <div class="text-xs text-gray-600">
+               YouTube, TikTok, brand deals
+              </div>
+             </div>
+            </div>
+            <div class="flex items-center gap-2"><span class="text-xl">🏦</span>
+             <div>
+              <div class="font-semibold">
+               Bank Wire Transfer
+              </div>
+              <div class="text-xs text-gray-600">
+               For larger payments
+              </div>
+             </div>
+            </div>
+           </div>
+          </div>
+         </div><button onclick="showTab('payments')" class="btn-money w-full"> Setup Payment Methods Now 💳 </button>
+        </div>
+       </div>
+      </div><!-- Quick Start Action Plan -->
+      <div class="earnings-card">
+       <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">⚡ Your 30-Day Quick Start Plan</h3>
+       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-white p-4 rounded-lg">
+         <div class="text-3xl mb-2 text-center">
+          📅
+         </div>
+         <div class="font-bold text-center text-gray-800 mb-2">
+          Week 1-2
+         </div>
+         <ul class="text-sm text-gray-700 space-y-1">
+          <li>✓ Choose your platform</li>
+          <li>✓ Create 10 AI-generated posts</li>
+          <li>✓ Post daily</li>
+          <li>✓ Engage with 20 accounts daily</li>
+          <li>✓ Reach 500-1,000 followers</li>
+         </ul>
+        </div>
+        <div class="bg-white p-4 rounded-lg">
+         <div class="text-3xl mb-2 text-center">
+          📈
+         </div>
+         <div class="font-bold text-center text-gray-800 mb-2">
+          Week 3
+         </div>
+         <ul class="text-sm text-gray-700 space-y-1">
+          <li>✓ Apply for Creator Fund</li>
+          <li>✓ Add affiliate links to bio</li>
+          <li>✓ Create first video script</li>
+          <li>✓ Reach 2,000-5,000 followers</li>
+          <li>✓ First earnings: $10-50</li>
+         </ul>
+        </div>
+        <div class="bg-white p-4 rounded-lg">
+         <div class="text-3xl mb-2 text-center">
+          💰
+         </div>
+         <div class="font-bold text-center text-gray-800 mb-2">
+          Week 4
+         </div>
+         <ul class="text-sm text-gray-700 space-y-1">
+          <li>✓ Pitch 5 Ethiopian brands</li>
+          <li>✓ Get first paid partnership</li>
+          <li>✓ Setup payment method</li>
+          <li>✓ Reach 10,000 followers</li>
+          <li>✓ Target: $100-300 earned! 🎉</li>
+         </ul>
+        </div>
+       </div>
+       <div class="mt-6 text-center"><button onclick="showTab('create')" class="btn-money text-xl py-4 px-8"> 🚀 START NOW - Generate My First Money-Making Post! </button>
+       </div>
+      </div>
+     </div>
+    </div><!-- Create Content Tab -->
+    <div id="create-tab" class="tab-content">
+     <div class="max-w-5xl mx-auto"><!-- Real-Time Earnings Preview -->
+      <div class="earnings-card mb-8">
+       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+         <div class="text-sm text-gray-600 font-semibold mb-1">
+          💵 Potential Earnings/Post
+         </div>
+         <div class="revenue-number" id="potential-earnings">
+          $0 - $0
+         </div>
+         <div class="text-xs text-gray-500" id="potential-earnings-local">
+          0 - 0 <span id="currency-display">ETB</span>
+         </div>
+        </div>
+        <div>
+         <div class="text-sm text-gray-600 font-semibold mb-1">
+          🔥 Viral Score
+         </div>
+         <div id="viral-score-display" class="viral-score viral-medium">
+          ⭐ Medium (60%)
+         </div>
+        </div>
+        <div>
+         <div class="text-sm text-gray-600 font-semibold mb-1">
+          🎯 Brand Match
+         </div>
+         <div class="text-2xl font-bold text-gray-800" id="brand-match-score">
+          75%
+         </div>
+         <div class="brand-match-bar">
+          <div class="brand-match-fill" id="brand-match-fill" style="width: 75%"></div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Platform Selection -->
+      <div class="card p-6 mb-6">
+       <h2 class="text-xl font-bold text-gray-800 mb-4">💎 Select Platform (Earnings Shown)</h2>
+       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="platform-btn active" onclick="selectPlatform('instagram')" data-cpm="0.5,3">
+         <div class="text-3xl mb-2">
+          📷
+         </div>
+         <div class="font-semibold text-sm">
+          Instagram
+         </div>
+         <div class="text-xs text-green-600 font-bold mt-1">
+          $0.50-$3/1K views
+         </div>
+        </div>
+        <div class="platform-btn" onclick="selectPlatform('tiktok')" data-cpm="0.02,0.04">
+         <div class="text-3xl mb-2">
+          🎵
+         </div>
+         <div class="font-semibold text-sm">
+          TikTok
+         </div>
+         <div class="text-xs text-green-600 font-bold mt-1">
+          $0.02-$0.04/1K views
+         </div>
+        </div>
+        <div class="platform-btn" onclick="selectPlatform('youtube')" data-cpm="1,3">
+         <div class="text-3xl mb-2">
+          ▶️
+         </div>
+         <div class="font-semibold text-sm">
+          YouTube
+         </div>
+         <div class="text-xs text-green-600 font-bold mt-1">
+          $1-$3/1K views
+         </div>
+        </div>
+        <div class="platform-btn" onclick="selectPlatform('twitter')" data-cpm="0.1,0.5">
+         <div class="text-3xl mb-2">
+          🐦
+         </div>
+         <div class="font-semibold text-sm">
+          Twitter/X
+         </div>
+         <div class="text-xs text-green-600 font-bold mt-1">
+          $0.10-$0.50/1K views
+         </div>
+        </div>
+        <div class="platform-btn" onclick="selectPlatform('linkedin')" data-cpm="2,5">
+         <div class="text-3xl mb-2">
+          💼
+         </div>
+         <div class="font-semibold text-sm">
+          LinkedIn
+         </div>
+         <div class="text-xs text-green-600 font-bold mt-1">
+          $2-$5/1K views
+         </div>
+        </div>
+        <div class="platform-btn" onclick="selectPlatform('facebook')" data-cpm="0.5,2">
+         <div class="text-3xl mb-2">
+          👥
+         </div>
+         <div class="font-semibold text-sm">
+          Facebook
+         </div>
+         <div class="text-xs text-green-600 font-bold mt-1">
+          $0.50-$2/1K views
+         </div>
+        </div>
+       </div>
+      </div><!-- Content Creation Form -->
+      <div class="card p-6 mb-6">
+       <h2 class="text-xl font-bold text-gray-800 mb-4">🚀 Create Money-Making Content</h2>
+       <form id="content-form" onsubmit="generateContent(event)">
+        <div class="mb-4"><label class="block text-sm font-semibold text-gray-700 mb-2"> 💡 Topic (Choose profitable niches!) </label> <textarea id="topic-input" class="input-field" rows="3" placeholder="E.g., Ethiopian coffee business, Make money online in East Africa, Tech startup tips..." required></textarea>
+         <div class="text-xs text-gray-500 mt-1">
+          💰 Tip: Finance, business, and tech topics earn 3x more!
+         </div>
+        </div>
+        <div class="mb-4"><label class="block text-sm font-semibold text-gray-700 mb-3"> 🎯 Content Style (Affects Earnings!) </label>
+         <div class="flex flex-wrap gap-2"><button type="button" class="tone-btn active" onclick="selectTone('professional')" data-viral="60"> 👔 Professional </button> <button type="button" class="tone-btn" onclick="selectTone('viral')" data-viral="95"> 🔥 Viral (Highest $$) </button> <button type="button" class="tone-btn" onclick="selectTone('educational')" data-viral="80"> 📚 Educational ($$$) </button> <button type="button" class="tone-btn" onclick="selectTone('inspirational')" data-viral="75"> ✨ Inspirational </button> <button type="button" class="tone-btn" onclick="selectTone('storytelling')" data-viral="85"> 📖 Storytelling ($$) </button> <button type="button" class="tone-btn" onclick="selectTone('funny')" data-viral="70"> 😂 Funny </button> <button type="button" class="tone-btn" onclick="selectTone('casual')" data-viral="50"> 😊 Casual </button>
+         </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+         <div><label class="block text-sm font-semibold text-gray-700 mb-2"> 👥 Target Audience Size </label> <select id="audience-size" class="input-field" onchange="updateEarnings()"> <option value="1000">1,000 - 5,000 followers</option> <option value="10000" selected>10,000 - 50,000 followers</option> <option value="100000">100,000 - 500,000 followers</option> <option value="500000">500,000+ followers</option> </select>
+         </div>
+         <div><label class="block text-sm font-semibold text-gray-700 mb-2"> 📈 Expected Engagement Rate </label> <select id="engagement-rate" class="input-field" onchange="updateEarnings()"> <option value="1">1% - Low</option> <option value="3" selected>3% - Average</option> <option value="5">5% - Good</option> <option value="10">10%+ - Excellent</option> </select>
+         </div>
+        </div>
+        <div class="flex items-center gap-4 mb-4 flex-wrap">
+         <div class="flex items-center"><input type="checkbox" id="include-monetization" class="mr-2 w-5 h-5" checked> <label for="include-monetization" class="text-sm font-semibold text-gray-700"> 💰 Include Monetization Tips </label>
+         </div>
+         <div class="flex items-center"><input type="checkbox" id="include-affiliate" class="mr-2 w-5 h-5"> <label for="include-affiliate" class="text-sm font-semibold text-gray-700"> 🔗 Add Affiliate Link Ideas </label>
+         </div>
+         <div class="flex items-center"><input type="checkbox" id="include-sponsor-pitch" class="mr-2 w-5 h-5"> <label for="include-sponsor-pitch" class="text-sm font-semibold text-gray-700"> 📧 Generate Sponsor Pitch </label>
+         </div>
+        </div><button type="submit" id="generate-btn" class="btn-money w-full"> �� Generate Money-Making Content + Revenue Plan </button>
+       </form>
+      </div><!-- Generated Content Display -->
+      <div id="generated-result" class="hidden">
+       <div class="card p-6">
+        <div class="flex justify-between items-center mb-4">
+         <h3 class="text-xl font-bold text-gray-800">✨ Your Money-Making Post</h3><span id="char-count" class="text-sm text-gray-600"></span>
+        </div><!-- Earnings Breakdown -->
+        <div class="earnings-card mb-4">
+         <h4 class="text-lg font-bold text-gray-800 mb-3">💵 Earnings Breakdown</h4>
+         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+          <div>
+           <div class="text-xs text-gray-600 mb-1">
+            1K Views
+           </div>
+           <div class="text-xl font-bold text-green-600" id="earn-1k">
+            $0
+           </div>
+           <div class="text-xs text-gray-500" id="earn-1k-local">
+            0 ETB
+           </div>
+          </div>
+          <div>
+           <div class="text-xs text-gray-600 mb-1">
+            10K Views
+           </div>
+           <div class="text-xl font-bold text-green-600" id="earn-10k">
+            $0
+           </div>
+           <div class="text-xs text-gray-500" id="earn-10k-local">
+            0 ETB
+           </div>
+          </div>
+          <div>
+           <div class="text-xs text-gray-600 mb-1">
+            100K Views
+           </div>
+           <div class="text-xl font-bold text-green-600" id="earn-100k">
+            $0
+           </div>
+           <div class="text-xs text-gray-500" id="earn-100k-local">
+            0 ETB
+           </div>
+          </div>
+          <div>
+           <div class="text-xs text-gray-600 mb-1">
+            Brand Deal
+           </div>
+           <div class="text-xl font-bold text-yellow-600" id="earn-brand">
+            $0
+           </div>
+           <div class="text-xs text-gray-500" id="earn-brand-local">
+            0 ETB
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="generated-content">
+         <div id="generated-text" class="text-gray-800 mb-4 whitespace-pre-wrap"></div>
+         <div class="mb-3">
+          <div class="font-semibold text-sm text-gray-700 mb-2">
+           🏷️ Money-Making Hashtags:
+          </div>
+          <div id="generated-hashtags"></div>
+         </div>
+        </div><!-- Affiliate Links Section -->
+        <div id="affiliate-section" class="hidden">
+         <div class="affiliate-box">
+          <h4 class="font-bold text-blue-800 mb-2 flex items-center"><span class="text-xl mr-2">🔗</span> Affiliate Link Ideas (Add to Bio/Comments)</h4>
+          <div id="affiliate-content" class="text-sm text-blue-900"></div>
+         </div>
+        </div><!-- Sponsor Pitch Section -->
+        <div id="sponsor-pitch-section" class="hidden">
+         <div class="bg-purple-50 border-l-4 border-purple-500 p-4 mt-4 rounded">
+          <h4 class="font-bold text-purple-800 mb-2 flex items-center"><span class="text-xl mr-2">📧</span> Sponsor Pitch Email Template</h4>
+          <div id="sponsor-pitch-content" class="text-sm text-purple-900 whitespace-pre-wrap"></div>
+         </div>
+        </div>
+        <div id="monetization-section" class="hidden"></div>
+        <div class="flex gap-3 mt-4 flex-wrap"><button onclick="copyContent()" class="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 flex-1"> 📋 Copy Content </button> <button onclick="savePost()" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 flex-1"> 💾 Save Post </button> <button onclick="regenerateContent()" class="bg-gray-600 text-white px-6 py-2 rounded-lg hover:bg-gray-700"> 🔄 Regenerate </button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Revenue Calculator Tab -->
+    <div id="earnings-tab" class="tab-content" style="display: none;">
+     <div class="max-w-4xl mx-auto">
+      <div class="card p-6 mb-6">
+       <h2 class="text-2xl font-bold text-gray-800 mb-4">💰 Real Revenue Calculator</h2>
+       <p class="text-gray-600 mb-6">Calculate exactly how much you can earn with your content</p>
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <div><label class="block text-sm font-semibold text-gray-700 mb-2">Platform</label> <select id="calc-platform" class="input-field" onchange="calculateRevenue()"> <option value="instagram">Instagram</option> <option value="tiktok">TikTok</option> <option value="youtube">YouTube</option> <option value="twitter">Twitter/X</option> <option value="linkedin">LinkedIn</option> <option value="facebook">Facebook</option> </select>
+        </div>
+        <div><label class="block text-sm font-semibold text-gray-700 mb-2">Monthly Views</label> <input type="number" id="calc-views" class="input-field" placeholder="e.g., 100000" value="100000" onchange="calculateRevenue()">
+        </div>
+       </div><button onclick="calculateRevenue()" class="btn-money w-full mb-6"> Calculate My Earnings 💵 </button>
+       <div id="revenue-results" class="hidden">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+         <div class="stat-card">
+          <div class="text-4xl mb-2">
+           💵
+          </div>
+          <div class="revenue-number text-3xl" id="monthly-ad-revenue">
+           $0
+          </div>
+          <div class="text-sm text-gray-600 mt-1">
+           Monthly Ad Revenue
+          </div>
+          <div class="text-xs text-gray-500" id="monthly-ad-local">
+           0 ETB
+          </div>
+         </div>
+         <div class="stat-card">
+          <div class="text-4xl mb-2">
+           🤝
+          </div>
+          <div class="revenue-number text-3xl" id="monthly-brand-revenue">
+           $0
+          </div>
+          <div class="text-sm text-gray-600 mt-1">
+           Brand Deals (Est.)
+          </div>
+          <div class="text-xs text-gray-500" id="monthly-brand-local">
+           0 ETB
+          </div>
+         </div>
+         <div class="stat-card">
+          <div class="text-4xl mb-2">
+           💰
+          </div>
+          <div class="revenue-number text-3xl" id="monthly-total-revenue">
+           $0
+          </div>
+          <div class="text-sm text-gray-600 mt-1">
+           Total Potential
+          </div>
+          <div class="text-xs text-gray-500" id="monthly-total-local">
+           0 ETB
+          </div>
+         </div>
+        </div>
+        <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded">
+         <h4 class="font-bold text-green-800 mb-2">📊 Annual Projection</h4>
+         <div class="text-2xl font-bold text-green-700" id="annual-revenue">
+          $0/year
+         </div>
+         <div class="text-sm text-green-600" id="annual-local">
+          0 ETB/year
+         </div>
+        </div>
+       </div>
+      </div><!-- Growth Projections -->
+      <div class="card p-6">
+       <h3 class="text-xl font-bold text-gray-800 mb-4">📈 Growth Projections</h3>
+       <div class="space-y-4">
+        <div class="flex justify-between items-center p-4 bg-gray-50 rounded-lg">
+         <div>
+          <div class="font-semibold text-gray-800">
+           Month 3
+          </div>
+          <div class="text-sm text-gray-600">
+           If you grow 10% monthly
+          </div>
+         </div>
+         <div class="text-right">
+          <div class="text-xl font-bold text-green-600" id="month-3-revenue">
+           $0
+          </div>
+          <div class="text-xs text-gray-500" id="month-3-local">
+           0 ETB
+          </div>
+         </div>
+        </div>
+        <div class="flex justify-between items-center p-4 bg-gray-50 rounded-lg">
+         <div>
+          <div class="font-semibold text-gray-800">
+           Month 6
+          </div>
+          <div class="text-sm text-gray-600">
+           If you grow 10% monthly
+          </div>
+         </div>
+         <div class="text-right">
+          <div class="text-xl font-bold text-green-600" id="month-6-revenue">
+           $0
+          </div>
+          <div class="text-xs text-gray-500" id="month-6-local">
+           0 ETB
+          </div>
+         </div>
+        </div>
+        <div class="flex justify-between items-center p-4 bg-green-50 rounded-lg border-2 border-green-500">
+         <div>
+          <div class="font-semibold text-green-800">
+           Month 12 🎯
+          </div>
+          <div class="text-sm text-green-700">
+           If you grow 10% monthly
+          </div>
+         </div>
+         <div class="text-right">
+          <div class="text-2xl font-bold text-green-700" id="month-12-revenue">
+           $0
+          </div>
+          <div class="text-xs text-green-600" id="month-12-local">
+           0 ETB
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Brand Deals Tab -->
+    <div id="brand-tab" class="tab-content" style="display: none;">
+     <div class="max-w-4xl mx-auto">
+      <div class="card p-6 mb-6">
+       <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center"><span class="text-3xl mr-3">🤝</span> Ethiopian &amp; East African Brand Partnerships</h2>
+       <p class="text-gray-600 mb-6">Connect with brands that pay creators in your region</p><!-- Brand Categories -->
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <div class="p-4 bg-gradient-to-br from-green-50 to-green-100 rounded-lg border-2 border-green-200">
+         <h4 class="font-bold text-green-800 mb-2">🇪🇹 Ethiopian Brands</h4>
+         <ul class="text-sm text-green-900 space-y-2">
+          <li><strong>Ethiopian Airlines:</strong> 50,000-200,000 ETB/campaign</li>
+          <li><strong>Ethio Telecom:</strong> 30,000-150,000 ETB/campaign</li>
+          <li><strong>Commercial Bank of Ethiopia:</strong> 40,000-180,000 ETB</li>
+          <li><strong>Ethiopian Coffee Companies:</strong> 20,000-100,000 ETB</li>
+          <li><strong>Dashen Bank:</strong> 35,000-160,000 ETB</li>
+          <li><strong>Awash Bank:</strong> 30,000-140,000 ETB</li>
+         </ul>
+        </div>
+        <div class="p-4 bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg border-2 border-blue-200">
+         <h4 class="font-bold text-blue-800 mb-2">🌍 East African Brands</h4>
+         <ul class="text-sm text-blue-900 space-y-2">
+          <li><strong>Safaricom (Kenya):</strong> $500-$3,000/post</li>
+          <li><strong>Equity Bank:</strong> $400-$2,500/post</li>
+          <li><strong>Jumia (Pan-African):</strong> $300-$2,000/post</li>
+          <li><strong>MTN:</strong> $600-$4,000/post</li>
+          <li><strong>Airtel:</strong> $400-$2,500/post</li>
+          <li><strong>Local Fashion Brands:</strong> $200-$1,500/post</li>
+         </ul>
+        </div>
+       </div><!-- Pricing Calculator -->
+       <div class="bg-yellow-50 border-l-4 border-yellow-500 p-6 rounded-lg">
+        <h4 class="font-bold text-yellow-800 mb-4 text-lg">💵 What Should You Charge?</h4>
+        <div class="mb-4"><label class="block text-sm font-semibold text-gray-700 mb-2">Your Follower Count</label> <select id="brand-followers" class="input-field" onchange="calculateBrandPrice()"> <option value="1000">1,000 - 10,000 (Nano)</option> <option value="10000">10,000 - 50,000 (Micro)</option> <option value="50000">50,000 - 100,000 (Mid-tier)</option> <option value="100000">100,000 - 500,000 (Macro)</option> <option value="500000">500,000+ (Mega)</option> </select>
+        </div><button onclick="calculateBrandPrice()" class="btn-money w-full mb-4"> Calculate My Brand Deal Price 💰 </button>
+        <div id="brand-pricing" class="hidden">
+         <div class="bg-white p-4 rounded-lg">
+          <div class="text-center mb-3">
+           <div class="text-sm text-gray-600 mb-1">
+            Recommended Price Range
+           </div>
+           <div class="text-3xl font-bold text-green-600" id="brand-price-range">
+            $0 - $0
+           </div>
+           <div class="text-sm text-gray-500" id="brand-price-local">
+            0 - 0 ETB
+           </div>
+          </div>
+          <div class="text-xs text-gray-600 space-y-1">
+           <div>
+            • Single Post: <span class="font-semibold" id="single-post-price">$0</span>
+           </div>
+           <div>
+            • Story (24hr): <span class="font-semibold" id="story-price">$0</span>
+           </div>
+           <div>
+            • Reel/Video: <span class="font-semibold" id="video-price">$0</span>
+           </div>
+           <div>
+            • Full Campaign (3 posts): <span class="font-semibold" id="campaign-price">$0</span>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Pitch Template Generator -->
+      <div class="card p-6">
+       <h3 class="text-xl font-bold text-gray-800 mb-4">📧 Generate Brand Pitch Email</h3>
+       <div class="mb-4"><label class="block text-sm font-semibold text-gray-700 mb-2">Brand Name</label> <input type="text" id="pitch-brand-name" class="input-field" placeholder="e.g., Ethiopian Airlines">
+       </div>
+       <div class="mb-4"><label class="block text-sm font-semibold text-gray-700 mb-2">Your Niche/Content Type</label> <input type="text" id="pitch-niche" class="input-field" placeholder="e.g., Travel &amp; Lifestyle, Tech Reviews, Food">
+       </div><button onclick="generatePitchEmail()" class="btn-money w-full mb-4"> Generate Professional Pitch Email 📧 </button>
+       <div id="pitch-result" class="hidden">
+        <div class="bg-gray-50 p-4 rounded-lg">
+         <div class="flex justify-between items-center mb-3">
+          <h4 class="font-bold text-gray-800">Your Pitch Email:</h4><button onclick="copyPitchEmail()" class="text-sm bg-green-600 text-white px-4 py-1 rounded hover:bg-green-700"> Copy Email </button>
+         </div>
+         <pre id="pitch-email-content" class="whitespace-pre-wrap text-sm text-gray-700 bg-white p-4 rounded border"></pre>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Video Scripts Tab -->
+    <div id="video-tab" class="tab-content" style="display: none;">
+     <div class="max-w-4xl mx-auto">
+      <div class="card p-6 mb-6">
+       <div class="flex items-center justify-between mb-4">
+        <h2 class="text-2xl font-bold text-gray-800">🎬 Money-Making Video Scripts</h2><span class="money-badge">💎 PREMIUM</span>
+       </div>
+       <p class="text-gray-600 mb-6">Video content earns 5-10x more than static posts!</p>
+       <form id="video-form" onsubmit="generateVideoScript(event)">
+        <div class="mb-4"><label class="block text-sm font-semibold text-gray-700 mb-2"> Video Topic (Choose money-making topics!) </label> <textarea id="video-topic-input" class="input-field" rows="3" placeholder="E.g., How to start a business in Ethiopia, Make money online, Investing tips..." required></textarea>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mb-4">
+         <div><label class="block text-sm font-semibold text-gray-700 mb-3">Duration</label>
+          <div class="space-y-2"><button type="button" class="tone-btn w-full active" onclick="selectDuration('15sec')"> ⚡ 15 seconds </button> <button type="button" class="tone-btn w-full" onclick="selectDuration('30sec')"> 🎯 30 seconds </button> <button type="button" class="tone-btn w-full" onclick="selectDuration('60sec')"> 📱 60 seconds (Best CPM) </button> <button type="button" class="tone-btn w-full" onclick="selectDuration('3min')"> 📹 3 minutes (Highest Earnings) </button>
+          </div>
+         </div>
+         <div><label class="block text-sm font-semibold text-gray-700 mb-2">Platform</label> <select id="video-platform" class="input-field mb-2"> <option value="tiktok">TikTok ($0.02-$0.04/1K)</option> <option value="youtube">YouTube ($1-$3/1K)</option> <option value="instagram">Instagram Reels ($0.50-$3/1K)</option> </select>
+          <div class="text-xs text-gray-600 bg-green-50 p-2 rounded">
+           💡 <strong>Tip:</strong> YouTube videos earn the most, but TikTok gets fastest viral growth!
+          </div>
+         </div>
+        </div><button type="submit" id="video-btn" class="btn-money w-full"> 🎬 Generate Money-Making Video Script </button>
+       </form>
+      </div>
+      <div id="video-script-result" class="hidden">
+       <div class="card p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-4">🎬 Your Video Script</h3><!-- Video Earnings Prediction -->
+        <div class="earnings-card mb-4">
+         <h4 class="text-lg font-bold text-gray-800 mb-3">💵 Video Earnings Potential</h4>
+         <div class="grid grid-cols-3 gap-4 text-center">
+          <div>
+           <div class="text-xs text-gray-600 mb-1">
+            10K Views
+           </div>
+           <div class="text-xl font-bold text-green-600" id="video-earn-10k">
+            $0
+           </div>
+          </div>
+          <div>
+           <div class="text-xs text-gray-600 mb-1">
+            100K Views
+           </div>
+           <div class="text-xl font-bold text-green-600" id="video-earn-100k">
+            $0
+           </div>
+          </div>
+          <div>
+           <div class="text-xs text-gray-600 mb-1">
+            1M Views
+           </div>
+           <div class="text-xl font-bold text-green-600" id="video-earn-1m">
+            $0
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded mb-4">
+         <pre id="video-script-text" class="whitespace-pre-wrap text-sm text-gray-800"></pre>
+        </div>
+        <div class="flex gap-3"><button onclick="copyVideoScript()" class="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 flex-1"> 📋 Copy Script </button> <button onclick="saveVideoScript()" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 flex-1"> 💾 Save Script </button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Saved Posts Tab -->
+    <div id="saved-tab" class="tab-content" style="display: none;">
+     <div class="max-w-4xl mx-auto">
+      <div class="flex justify-between items-center mb-6">
+       <div>
+        <h2 class="text-2xl font-bold text-gray-800">💾 My Money-Making Content</h2>
+        <p class="text-sm text-gray-600 mt-1"><span id="saved-count">0</span> items saved • Total potential: <span id="total-earnings-saved" class="font-bold text-green-600">$0</span></p>
+       </div>
+      </div>
+      <div id="saved-posts-list"></div>
+      <div id="no-saved" class="text-center py-20">
+       <div class="text-6xl mb-4">
+        💰
+       </div>
+       <h3 class="text-xl font-bold text-gray-700 mb-2">Start Creating Money-Making Content</h3>
+       <p class="text-gray-500 mb-6">Generate your first AI-powered post and start earning</p><button class="btn-money" onclick="showTab('create')"> Create Your First Post 🚀 </button>
+      </div>
+     </div>
+    </div><!-- Payment Setup Tab -->
+    <div id="payments-tab" class="tab-content" style="display: none;">
+     <div class="max-w-4xl mx-auto">
+      <div class="card p-6 mb-6">
+       <h2 class="text-2xl font-bold text-gray-800 mb-4">💳 Payment Methods in Ethiopia 🇪🇹</h2>
+       <p class="text-gray-600 mb-6">Set up how you'll receive your earnings</p>
+       <div class="space-y-4">
+        <div class="payment-method active">
+         <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+           <div class="text-3xl">
+            📱
+           </div>
+           <div>
+            <div class="font-bold text-gray-800">
+             Telebirr
+            </div>
+            <div class="text-sm text-gray-600">
+             Fastest for local payments
+            </div>
+           </div>
+          </div>
+          <div class="text-green-600 font-bold">
+           ✓ Recommended
+          </div>
+         </div>
+        </div>
+        <div class="payment-method">
+         <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+           <div class="text-3xl">
+            💰
+           </div>
+           <div>
+            <div class="font-bold text-gray-800">
+             M-Pesa
+            </div>
+            <div class="text-sm text-gray-600">
+             East African standard
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="payment-method">
+         <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+           <div class="text-3xl">
+            🏦
+           </div>
+           <div>
+            <div class="font-bold text-gray-800">
+             CBE Birr
+            </div>
+            <div class="text-sm text-gray-600">
+             Commercial Bank of Ethiopia
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="payment-method">
+         <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+           <div class="text-3xl">
+            🌍
+           </div>
+           <div>
+            <div class="font-bold text-gray-800">
+             Western Union
+            </div>
+            <div class="text-sm text-gray-600">
+             International transfers
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="payment-method">
+         <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+           <div class="text-3xl">
+            💵
+           </div>
+           <div>
+            <div class="font-bold text-gray-800">
+             Bank Transfer
+            </div>
+            <div class="text-sm text-gray-600">
+             Direct to Ethiopian bank account
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Payment Tips -->
+      <div class="card p-6">
+       <h3 class="text-xl font-bold text-gray-800 mb-4">💡 Payment Collection Tips</h3>
+       <div class="space-y-3">
+        <div class="flex gap-3 p-3 bg-green-50 rounded-lg">
+         <div class="text-2xl">
+          ✅
+         </div>
+         <div>
+          <div class="font-semibold text-gray-800">
+           For Ethiopian Brands:
+          </div>
+          <div class="text-sm text-gray-600">
+           Request payment via Telebirr or CBE Birr - instant transfer
+          </div>
+         </div>
+        </div>
+        <div class="flex gap-3 p-3 bg-blue-50 rounded-lg">
+         <div class="text-2xl">
+          ✅
+         </div>
+         <div>
+          <div class="font-semibold text-gray-800">
+           For International Brands:
+          </div>
+          <div class="text-sm text-gray-600">
+           Use Western Union or PayPal (via international partner)
+          </div>
+         </div>
+        </div>
+        <div class="flex gap-3 p-3 bg-yellow-50 rounded-lg">
+         <div class="text-2xl">
+          ✅
+         </div>
+         <div>
+          <div class="font-semibold text-gray-800">
+           Payment Terms:
+          </div>
+          <div class="text-sm text-gray-600">
+           Always request 50% upfront, 50% after posting
+          </div>
+         </div>
+        </div>
+        <div class="flex gap-3 p-3 bg-purple-50 rounded-lg">
+         <div class="text-2xl">
+          ✅
+         </div>
+         <div>
+          <div class="font-semibold text-gray-800">
+           Platform Earnings:
+          </div>
+          <div class="text-sm text-gray-600">
+           YouTube: AdSense direct deposit • TikTok: Creator Fund to bank • Instagram: Meta payouts
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </main><!-- Footer -->
+   <footer class="gradient-money text-white py-6 text-center">
+    <div id="social-links-container" class="mb-4"></div>
+    <p id="footer-text" class="font-semibold">Built by Creators, For Creators 🇪🇹</p>
+    <p class="text-xs text-green-100 mt-1">Turn your content into cash • Start earning today</p>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      app_title: '💰 Money-Making Social Media AI',
+      app_tagline: 'Turn Content Into Cash - East Africa Edition',
+      brand_name: 'Your Brand',
+      currency_label: 'ETB',
+      instagram_handle: '@yourhandle',
+      tiktok_handle: '@yourhandle',
+      youtube_handle: '@yourchannel',
+      twitter_handle: '@yourhandle',
+      facebook_handle: 'YourPage',
+      linkedin_handle: 'your-name',
+      footer_text: 'Built by Creators, For Creators 🇪🇹'
+    };
+
+    const ETB_RATE = 50; // 1 USD = 50 ETB (approximate)
+
+    let savedPosts = [];
+    let selectedPlatform = 'instagram';
+    let selectedTone = 'professional';
+    let selectedDuration = '15sec';
+    let currentGenerated = null;
+    let currentVideoScript = null;
+
+    const platformCPM = {
+      instagram: { min: 0.5, max: 3 },
+      tiktok: { min: 0.02, max: 0.04 },
+      youtube: { min: 1, max: 3 },
+      twitter: { min: 0.1, max: 0.5 },
+      linkedin: { min: 2, max: 5 },
+      facebook: { min: 0.5, max: 2 }
+    };
+
+    const viralScores = {
+      professional: 60,
+      casual: 50,
+      funny: 70,
+      inspirational: 75,
+      educational: 80,
+      viral: 95,
+      storytelling: 85
+    };
+
+    // Data SDK Handler
+    const dataHandler = {
+      onDataChanged(data) {
+        savedPosts = data.sort((a, b) => new Date(b.date) - new Date(a.date));
+        renderSavedPosts();
+        updateTotalEarnings();
+      }
+    };
+
+    // Element SDK Implementation
+    async function onConfigChange(config) {
+      document.getElementById('app-title').textContent = config.app_title || defaultConfig.app_title;
+      document.getElementById('app-tagline').textContent = config.app_tagline || defaultConfig.app_tagline;
+      document.getElementById('footer-text').textContent = config.footer_text || defaultConfig.footer_text;
+      
+      const currencyLabel = config.currency_label || defaultConfig.currency_label;
+      document.querySelectorAll('#currency-display').forEach(el => {
+        el.textContent = currencyLabel;
+      });
+
+      renderSocialLinks(config);
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ['app_title', config.app_title || defaultConfig.app_title],
+        ['app_tagline', config.app_tagline || defaultConfig.app_tagline],
+        ['brand_name', config.brand_name || defaultConfig.brand_name],
+        ['currency_label', config.currency_label || defaultConfig.currency_label],
+        ['instagram_handle', config.instagram_handle || defaultConfig.instagram_handle],
+        ['tiktok_handle', config.tiktok_handle || defaultConfig.tiktok_handle],
+        ['youtube_handle', config.youtube_handle || defaultConfig.youtube_handle],
+        ['twitter_handle', config.twitter_handle || defaultConfig.twitter_handle],
+        ['facebook_handle', config.facebook_handle || defaultConfig.facebook_handle],
+        ['linkedin_handle', config.linkedin_handle || defaultConfig.linkedin_handle],
+        ['footer_text', config.footer_text || defaultConfig.footer_text]
+      ]);
+    }
+
+    // Render Social Links
+    function renderSocialLinks(config) {
+      const container = document.getElementById('social-links-container');
+      if (!container) return;
+
+      const socialLinks = [
+        { icon: '📷', name: 'Instagram', handle: config.instagram_handle || defaultConfig.instagram_handle, url: 'https://instagram.com/' },
+        { icon: '🎵', name: 'TikTok', handle: config.tiktok_handle || defaultConfig.tiktok_handle, url: 'https://tiktok.com/' },
+        { icon: '▶️', name: 'YouTube', handle: config.youtube_handle || defaultConfig.youtube_handle, url: 'https://youtube.com/' },
+        { icon: '🐦', name: 'Twitter', handle: config.twitter_handle || defaultConfig.twitter_handle, url: 'https://twitter.com/' },
+        { icon: '👥', name: 'Facebook', handle: config.facebook_handle || defaultConfig.facebook_handle, url: 'https://facebook.com/' },
+        { icon: '💼', name: 'LinkedIn', handle: config.linkedin_handle || defaultConfig.linkedin_handle, url: 'https://linkedin.com/in/' }
+      ];
+
+      const validLinks = socialLinks.filter(link => 
+        link.handle && 
+        link.handle !== defaultConfig[link.name.toLowerCase() + '_handle'] && 
+        !link.handle.includes('yourhandle') && 
+        !link.handle.includes('yourchannel') &&
+        !link.handle.includes('YourPage') &&
+        !link.handle.includes('your-name')
+      );
+
+      if (validLinks.length === 0) {
+        container.innerHTML = '';
+        return;
+      }
+
+      container.innerHTML = `
+        <div class="flex justify-center items-center gap-4 flex-wrap">
+          <span class="text-green-100 font-semibold">Follow me:</span>
+          ${validLinks.map(link => {
+            const cleanHandle = link.handle.replace('@', '');
+            const fullUrl = link.url + cleanHandle;
+            return `
+              <a href="${fullUrl}" target="_blank" rel="noopener noreferrer" 
+                 class="bg-white bg-opacity-20 hover:bg-opacity-30 px-4 py-2 rounded-full transition-all flex items-center gap-2 text-white font-semibold">
+                <span class="text-xl">${link.icon}</span>
+                <span class="text-sm">${link.handle}</span>
+              </a>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    // Initialize
+    async function init() {
+      try {
+        if (window.elementSdk) {
+          await window.elementSdk.init({
+            defaultConfig,
+            onConfigChange,
+            mapToCapabilities,
+            mapToEditPanelValues
+          });
+        }
+
+        if (window.dataSdk) {
+          const result = await window.dataSdk.init(dataHandler);
+          if (!result.isOk) {
+            showToast('Failed to initialize storage', 'error');
+          }
+        }
+
+        updateEarnings();
+        renderSocialLinks(defaultConfig);
+      } catch (error) {
+        showToast('Initialization failed', 'error');
+      }
+    }
+
+    // Tab Navigation
+    function showTab(tabName) {
+      document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(content => content.style.display = 'none');
+      
+      event.target.classList.add('active');
+      document.getElementById(`${tabName}-tab`).style.display = 'block';
+    }
+
+    // Platform Selection
+    function selectPlatform(platform) {
+      selectedPlatform = platform;
+      document.querySelectorAll('.platform-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.closest('.platform-btn').classList.add('active');
+      updateEarnings();
+    }
+
+    // Tone Selection
+    function selectTone(tone) {
+      selectedTone = tone;
+      document.querySelectorAll('.tone-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+      updateEarnings();
+    }
+
+    // Duration Selection
+    function selectDuration(duration) {
+      selectedDuration = duration;
+      document.querySelectorAll('.duration-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+
+    // Update Earnings Preview
+    function updateEarnings() {
+      const audienceSize = parseInt(document.getElementById('audience-size')?.value || 10000);
+      const engagementRate = parseFloat(document.getElementById('engagement-rate')?.value || 3);
+      
+      const estimatedViews = audienceSize * (engagementRate / 100);
+      const cpm = platformCPM[selectedPlatform];
+      
+      const minEarn = ((estimatedViews / 1000) * cpm.min).toFixed(2);
+      const maxEarn = ((estimatedViews / 1000) * cpm.max).toFixed(2);
+      
+      document.getElementById('potential-earnings').textContent = `$${minEarn} - $${maxEarn}`;
+      document.getElementById('potential-earnings-local').innerHTML = `${(minEarn * ETB_RATE).toFixed(0)} - ${(maxEarn * ETB_RATE).toFixed(0)} <span id="currency-display">${defaultConfig.currency_label}</span>`;
+      
+      const viralScore = viralScores[selectedTone];
+      const scoreClass = viralScore >= 80 ? 'viral-high' : viralScore >= 65 ? 'viral-medium' : 'viral-good';
+      const scoreEmoji = viralScore >= 80 ? '🔥' : viralScore >= 65 ? '⭐' : '✓';
+      document.getElementById('viral-score-display').className = `viral-score ${scoreClass}`;
+      document.getElementById('viral-score-display').textContent = `${scoreEmoji} ${viralScore}% Viral Potential`;
+      
+      const brandMatch = Math.min(95, 50 + (audienceSize / 10000) * 5 + viralScore / 5);
+      document.getElementById('brand-match-score').textContent = `${brandMatch.toFixed(0)}%`;
+      document.getElementById('brand-match-fill').style.width = `${brandMatch}%`;
+    }
+
+    // Generate Content
+    async function generateContent(event) {
+      event.preventDefault();
+
+      const btn = document.getElementById('generate-btn');
+      btn.disabled = true;
+      btn.innerHTML = '<div class="loader"></div>Generating Money-Making Content...';
+
+      const topic = document.getElementById('topic-input').value.trim();
+      const includeMonetization = document.getElementById('include-monetization').checked;
+      const includeAffiliate = document.getElementById('include-affiliate').checked;
+      const includeSponsorPitch = document.getElementById('include-sponsor-pitch').checked;
+      const audienceSize = document.getElementById('audience-size').value;
+      const engagementRate = document.getElementById('engagement-rate').value;
+
+      setTimeout(() => {
+        const content = generateAIContent(topic, selectedPlatform, selectedTone);
+        const hashtags = generateHashtags(topic, selectedPlatform);
+        const monetizationTip = includeMonetization ? generateMonetizationTip(selectedPlatform, topic) : null;
+        const affiliateLinks = includeAffiliate ? generateAffiliateIdeas(topic, selectedPlatform) : null;
+        const sponsorPitch = includeSponsorPitch ? generateSponsorPitch(topic, audienceSize) : null;
+        
+        const earnings = calculateEarnings(audienceSize, engagementRate);
+
+        currentGenerated = {
+          content,
+          hashtags,
+          platform: selectedPlatform,
+          tone: selectedTone,
+          monetizationTip,
+          affiliateLinks,
+          sponsorPitch,
+          estimatedEarnings: `$${earnings.min}-${earnings.max}`,
+          brandMatchScore: Math.floor(50 + Math.random() * 40),
+          viralPotential: viralScores[selectedTone] + '%',
+          bestPostTime: '6-9 PM EAT',
+          audienceSize,
+          engagementRate
+        };
+
+        displayGeneratedContent(content, hashtags, monetizationTip, affiliateLinks, sponsorPitch, earnings);
+
+        btn.disabled = false;
+        btn.innerHTML = '💰 Generate Money-Making Content + Revenue Plan';
+      }, 2000);
+    }
+
+    // Calculate Earnings
+    function calculateEarnings(audienceSize, engagementRate) {
+      const views = audienceSize * (engagementRate / 100);
+      const cpm = platformCPM[selectedPlatform];
+      
+      const brandDealMultiplier = audienceSize > 100000 ? 5 : audienceSize > 50000 ? 3 : audienceSize > 10000 ? 2 : 1;
+      
+      return {
+        views,
+        earn1k: {
+          usd: ((1000 / 1000) * ((cpm.min + cpm.max) / 2)).toFixed(2),
+          local: (((1000 / 1000) * ((cpm.min + cpm.max) / 2)) * ETB_RATE).toFixed(0)
+        },
+        earn10k: {
+          usd: ((10000 / 1000) * ((cpm.min + cpm.max) / 2)).toFixed(2),
+          local: (((10000 / 1000) * ((cpm.min + cpm.max) / 2)) * ETB_RATE).toFixed(0)
+        },
+        earn100k: {
+          usd: ((100000 / 1000) * ((cpm.min + cpm.max) / 2)).toFixed(2),
+          local: (((100000 / 1000) * ((cpm.min + cpm.max) / 2)) * ETB_RATE).toFixed(0)
+        },
+        brandDeal: {
+          usd: (50 * brandDealMultiplier).toFixed(0),
+          local: (50 * brandDealMultiplier * ETB_RATE).toFixed(0)
+        },
+        min: ((views / 1000) * cpm.min).toFixed(2),
+        max: ((views / 1000) * cpm.max).toFixed(2)
+      };
+    }
+
+    // Generate AI Content
+    function generateAIContent(topic, platform, tone) {
+      const brandName = (window.elementSdk?.config?.brand_name || defaultConfig.brand_name);
+      let content = '';
+
+      const intros = {
+        professional: `💼 Professional Insight: ${topic}`,
+        casual: `Hey everyone! 👋 Let's talk about ${topic}`,
+        funny: `You won't believe this... 😄 ${topic}`,
+        inspirational: `✨ Transform your life with ${topic}`,
+        educational: `📚 LEARN: ${topic}`,
+        viral: `🔥 EVERYONE NEEDS TO SEE THIS: ${topic}`,
+        storytelling: `Let me tell you about ${topic}...`
+      };
+
+      content = `${intros[tone]}\n\n`;
+      
+      if (platform === 'twitter') {
+        content += `This changed everything for me.\n\n`;
+        content += `Tap into the power of ${topic}! 🇪🇹\n\n`;
+        content += `Follow ${brandName} for more ������`;
+      } else {
+        content += `🇪🇹 ${topic} is creating opportunities across East Africa.\n\n`;
+        content += `Here's what you need to know:\n`;
+        content += `✅ Real results from Ethiopian creators\n`;
+        content += `✅ Proven strategies that work in East Africa\n`;
+        content += `✅ Start earning TODAY\n\n`;
+        content += `${brandName} brings you authentic content that converts.\n\n`;
+        content += `💬 Comment "INFO" for the full guide\n`;
+        content += `👉 Save this post - you'll need it\n`;
+        content += `🔄 Share with someone who needs this\n`;
+        content += `❤️ Follow ${brandName} for daily money-making tips!`;
+      }
+
+      return content;
+    }
+
+    // Generate Hashtags
+    function generateHashtags(topic, platform) {
+      const moneyHashtags = ['#MakeMoneyOnline', '#PassiveIncome', '#SideHustle', '#Ethiopia', '#EastAfrica', '#AddisAbaba'];
+      const words = topic.toLowerCase().split(' ').filter(w => w.length > 3).slice(0, 2);
+      const topicTags = words.map(w => `#${w.replace(/[^a-z0-9]/g, '')}`);
+      
+      const platformTags = {
+        instagram: ['#instabusiness', '#entrepreneur', '#success', '#money'],
+        tiktok: ['#fyp', '#viral', '#trending', '#business'],
+        youtube: ['#youtube', '#subscribe', '#tutorial'],
+        twitter: ['#TwitterBusiness', '#Startup'],
+        linkedin: ['#Business', '#Professional', '#Career', '#Leadership'],
+        facebook: ['#FacebookBusiness', '#Community']
+      };
+
+      return [...topicTags, ...moneyHashtags, ...platformTags[platform]].slice(0, 15);
+    }
+
+    // Generate Monetization Tip
+    function generateMonetizationTip(platform, topic) {
+      const tips = {
+        instagram: `💰 INSTAGRAM MONEY-MAKING STRATEGY:\n• Partner with Ethiopian brands (${(2000 * ETB_RATE).toFixed(0)}-${(50000 * ETB_RATE).toFixed(0)} ETB/post)\n• Reels Bonus Program: Apply when available\n• Affiliate links in bio: 5-10% commission\n• Instagram Shopping: Sell directly\n• DM brands: "I'd love to collaborate"\n• Best posting time: 6-9 PM EAT\n• Use M-Pesa/Telebirr for payments`,
+        
+        tiktok: `💰 TIKTOK MONEY-MAKING STRATEGY:\n• Creator Fund: $${platformCPM.tiktok.min}-$${platformCPM.tiktok.max}/1K views\n• Live Gifts: Enable at 1K followers (${(100 * ETB_RATE).toFixed(0)}-${(1000 * ETB_RATE).toFixed(0)} ETB/live)\n• Brand deals: ${(5000 * ETB_RATE).toFixed(0)}-${(100000 * ETB_RATE).toFixed(0)} ETB for viral content\n• Add product links in bio\n• Post 3x daily for algorithm boost\n• Use trending Ethiopian sounds\n• Payment via Telebirr recommended`,
+        
+        youtube: `💰 YOUTUBE MONEY-MAKING STRATEGY:\n• AdSense: $${platformCPM.youtube.min}-$${platformCPM.youtube.max}/1K views\n• Need: 1,000 subs + 4,000 watch hours\n• Channel Memberships: $0.99-$4.99/month\n• Super Thanks: Viewer tips\n• Sponsored videos: ${(10000 * ETB_RATE).toFixed(0)}-${(200000 * ETB_RATE).toFixed(0)} ETB\n• Longer videos (8+ min) = more ads = more $$$\n• Payment via bank transfer or Western Union`,
+        
+        linkedin: `💰 LINKEDIN MONEY-MAKING STRATEGY:\n• Position as expert = consulting gigs\n• Ethiopian startups pay ${(20000 * ETB_RATE).toFixed(0)}-${(100000 * ETB_RATE).toFixed(0)} ETB/project\n• B2B content attracts high-value clients\n• Speaking opportunities at conferences\n• Freelance rates: Higher for LinkedIn audience\n• Post industry insights 3x weekly`,
+        
+        facebook: `💰 FACEBOOK MONEY-MAKING STRATEGY:\n• Ad Breaks: $${platformCPM.facebook.min}-$${platformCPM.facebook.max}/1K views\n• Facebook Groups: Build community, sell access\n• Marketplace: Direct sales\n• Local brand partnerships: ${(5000 * ETB_RATE).toFixed(0)}-${(30000 * ETB_RATE).toFixed(0)} ETB\n• Video content earns most\n• Payment via CBE Birr or bank transfer`,
+        
+        twitter: `💰 TWITTER MONEY-MAKING STRATEGY:\n• Twitter Blue subscriptions\n• Sponsored tweets: Build 10K+ followers first\n• Ethiopian tech companies hiring\n• Share expertise = consulting clients\n• Thread monetization coming soon\n• Use for networking = job opportunities`
+      };
+
+      return tips[platform] || tips.instagram;
+    }
+
+    // Generate Affiliate Ideas
+    function generateAffiliateIdeas(topic, platform) {
+      return `🔗 AFFILIATE OPPORTUNITIES:\n\n` +
+        `1. Ethiopian E-commerce:\n` +
+        `   • Jumia Ethiopia affiliate program\n` +
+        `   • 5-10% commission per sale\n` +
+        `   • Link in bio/comments\n\n` +
+        `2. Online Courses:\n` +
+        `   • Udemy affiliate links\n` +
+        `   • Coursera partnerships\n` +
+        `   • Earn 20-50% per referral\n\n` +
+        `3. Tech Products:\n` +
+        `   • Amazon Associates (ship to Ethiopia)\n` +
+        `   • AliExpress affiliate program\n` +
+        `   • 3-10% commission\n\n` +
+        `4. Financial Services:\n` +
+        `   • Promote Ethiopian digital banks\n` +
+        `   • Mobile money services\n` +
+        `   • Referral bonuses: ${(500 * ETB_RATE).toFixed(0)}-${(2000 * ETB_RATE).toFixed(0)} ETB each\n\n` +
+        `💡 Add affiliate disclaimer: "I earn from qualifying purchases"`;
+    }
+
+    // Generate Sponsor Pitch
+    function generateSponsorPitch(topic, audienceSize) {
+      const brandName = (window.elementSdk?.config?.brand_name || defaultConfig.brand_name);
+      const followers = parseInt(audienceSize);
+      const priceRange = followers > 100000 ? '$500-$2000' : followers > 50000 ? '$200-$800' : '$50-$300';
+      const priceRangeETB = followers > 100000 ? `${(500 * ETB_RATE).toFixed(0)}-${(2000 * ETB_RATE).toFixed(0)}` : 
+                            followers > 50000 ? `${(200 * ETB_RATE).toFixed(0)}-${(800 * ETB_RATE).toFixed(0)}` : 
+                            `${(50 * ETB_RATE).toFixed(0)}-${(300 * ETB_RATE).toFixed(0)}`;
+
+      return `Subject: Partnership Opportunity - ${brandName} x [Brand Name]\n\n` +
+        `Dear [Brand Name] Team,\n\n` +
+        `I hope this email finds you well. My name is [Your Name], and I'm the creator behind ${brandName}, ` +
+        `a social media presence focused on ${topic} with ${audienceSize.toLocaleString()}+ engaged followers ` +
+        `primarily in Ethiopia and East Africa.\n\n` +
+        `I've been following [Brand Name]'s work and believe there's a great opportunity for collaboration. ` +
+        `My audience is highly engaged (${document.getElementById('engagement-rate')?.value || 3}% engagement rate) ` +
+        `and actively interested in ${topic}.\n\n` +
+        `WHAT I OFFER:\n` +
+        `• Authentic content creation that resonates with Ethiopian/East African audience\n` +
+        `• Professional photography/videography\n` +
+        `• Instagram post + Stories package\n` +
+        `• Usage rights for your marketing materials\n` +
+        `• Detailed performance analytics\n\n` +
+        `AUDIENCE DEMOGRAPHICS:\n` +
+        `• ${audienceSize.toLocaleString()}+ followers (${selectedPlatform})\n` +
+        `• Primary location: Ethiopia 🇪🇹 & East Africa\n` +
+        `• Average engagement: ${document.getElementById('engagement-rate')?.value || 3}%\n` +
+        `• Age range: 18-35\n\n` +
+        `INVESTMENT:\n` +
+        `• Single post: ${priceRange} (${priceRangeETB} ETB)\n` +
+        `• Campaign package (3 posts): [15% discount]\n` +
+        `• Payment via Telebirr, M-Pesa, or bank transfer\n` +
+        `• 50% upfront, 50% after posting\n\n` +
+        `I'd love to schedule a call to discuss how we can work together to reach the Ethiopian market.\n\n` +
+        `Best regards,\n` +
+        `[Your Name]\n` +
+        `${brandName}\n` +
+        `[Your Email]\n` +
+        `[Your Phone]`;
+    }
+
+    // Display Generated Content
+    function displayGeneratedContent(content, hashtags, monetizationTip, affiliateLinks, sponsorPitch, earnings) {
+      document.getElementById('generated-text').textContent = content;
+      document.getElementById('generated-hashtags').innerHTML = hashtags.map(tag => 
+        `<span class="inline-block bg-green-600 text-white px-3 py-1 rounded-full text-sm mr-2 mb-2">${tag}</span>`
+      ).join('');
+      
+      document.getElementById('char-count').textContent = `${content.length} characters`;
+      
+      // Display earnings
+      document.getElementById('earn-1k').textContent = `$${earnings.earn1k.usd}`;
+      document.getElementById('earn-1k-local').textContent = `${earnings.earn1k.local} ETB`;
+      document.getElementById('earn-10k').textContent = `$${earnings.earn10k.usd}`;
+      document.getElementById('earn-10k-local').textContent = `${earnings.earn10k.local} ETB`;
+      document.getElementById('earn-100k').textContent = `$${earnings.earn100k.usd}`;
+      document.getElementById('earn-100k-local').textContent = `${earnings.earn100k.local} ETB`;
+      document.getElementById('earn-brand').textContent = `$${earnings.brandDeal.usd}`;
+      document.getElementById('earn-brand-local').textContent = `${earnings.brandDeal.local} ETB`;
+      
+      // Monetization tip
+      const monetizationSection = document.getElementById('monetization-section');
+      if (monetizationTip) {
+        monetizationSection.innerHTML = `
+          <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4 mt-4 rounded">
+            <h4 class="font-bold text-yellow-800 mb-2 flex items-center">
+              <span class="text-xl mr-2">💰</span>
+              How to Monetize This Content (Ethiopia 🇪🇹)
+            </h4>
+            <pre class="text-sm text-yellow-900 whitespace-pre-wrap">${monetizationTip}</pre>
+          </div>
+        `;
+        monetizationSection.classList.remove('hidden');
+      } else {
+        monetizationSection.classList.add('hidden');
+      }
+
+      // Affiliate links
+      const affiliateSection = document.getElementById('affiliate-section');
+      if (affiliateLinks) {
+        document.getElementById('affiliate-content').innerHTML = `<pre class="whitespace-pre-wrap">${affiliateLinks}</pre>`;
+        affiliateSection.classList.remove('hidden');
+      } else {
+        affiliateSection.classList.add('hidden');
+      }
+
+      // Sponsor pitch
+      const sponsorPitchSection = document.getElementById('sponsor-pitch-section');
+      if (sponsorPitch) {
+        document.getElementById('sponsor-pitch-content').textContent = sponsorPitch;
+        sponsorPitchSection.classList.remove('hidden');
+      } else {
+        sponsorPitchSection.classList.add('hidden');
+      }
+
+      document.getElementById('generated-result').classList.remove('hidden');
+      document.getElementById('generated-result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // Copy Content
+    function copyContent() {
+      if (!currentGenerated) return;
+
+      let fullContent = currentGenerated.content + '\n\n' + currentGenerated.hashtags.join(' ');
+      
+      if (currentGenerated.affiliateLinks) {
+        fullContent += '\n\n' + currentGenerated.affiliateLinks;
+      }
+
+      navigator.clipboard.writeText(fullContent).then(() => {
+        showToast('💰 Content copied! Go make that money!', 'success');
+      }).catch(() => {
+        showToast('Failed to copy content', 'error');
+      });
+    }
+
+    // Save Post
+    async function savePost() {
+      if (!currentGenerated) return;
+
+      if (savedPosts.length >= 999) {
+        const limitDiv = document.createElement('div');
+        limitDiv.className = 'fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white p-6 rounded-lg shadow-2xl z-50 border-4 border-red-500 max-w-md';
+        limitDiv.innerHTML = `
+          <h3 class="text-xl font-bold text-red-600 mb-3">⚠️ Storage Limit Reached</h3>
+          <p class="text-gray-700 mb-4">Maximum limit of 999 saved posts reached. Delete some posts first.</p>
+          <button onclick="this.closest('div').remove()" class="btn-money w-full">Got it</button>
+        `;
+        document.body.appendChild(limitDiv);
+        return;
+      }
+
+      try {
+        const result = await window.dataSdk.create({
+          id: `post-${Date.now()}`,
+          date: new Date().toISOString(),
+          platform: currentGenerated.platform,
+          content: currentGenerated.content,
+          hashtags: currentGenerated.hashtags.join(' '),
+          tone: currentGenerated.tone,
+          type: 'post',
+          saved: true,
+          monetizationTip: currentGenerated.monetizationTip || '',
+          duration: '',
+          estimatedEarnings: currentGenerated.estimatedEarnings,
+          brandMatchScore: currentGenerated.brandMatchScore,
+          viralPotential: currentGenerated.viralPotential,
+          bestPostTime: currentGenerated.bestPostTime,
+          audienceSize: currentGenerated.audienceSize,
+          engagementRate: currentGenerated.engagementRate,
+          affiliateLinks: currentGenerated.affiliateLinks || '',
+          sponsorPitch: currentGenerated.sponsorPitch || ''
+        });
+
+        if (result.isOk) {
+          showToast('💾 Post saved! Keep creating money-making content!', 'success');
+        } else {
+          throw new Error('Failed to save');
+        }
+      } catch (error) {
+        showToast('Failed to save post', 'error');
+      }
+    }
+
+    // Regenerate Content
+    function regenerateContent() {
+      document.getElementById('generate-btn').click();
+    }
+
+    // Calculate Revenue
+    function calculateRevenue() {
+      const platform = document.getElementById('calc-platform').value;
+      const views = parseInt(document.getElementById('calc-views').value) || 0;
+      
+      const cpm = platformCPM[platform];
+      const avgCPM = (cpm.min + cpm.max) / 2;
+      
+      const monthlyAdRevenue = (views / 1000) * avgCPM;
+      const monthlyBrandDeals = views > 500000 ? 2000 : views > 100000 ? 500 : views > 50000 ? 200 : 100;
+      const monthlyTotal = monthlyAdRevenue + monthlyBrandDeals;
+      const annualRevenue = monthlyTotal * 12;
+      
+      document.getElementById('monthly-ad-revenue').textContent = `$${monthlyAdRevenue.toFixed(0)}`;
+      document.getElementById('monthly-ad-local').textContent = `${(monthlyAdRevenue * ETB_RATE).toFixed(0)} ETB`;
+      
+      document.getElementById('monthly-brand-revenue').textContent = `$${monthlyBrandDeals}`;
+      document.getElementById('monthly-brand-local').textContent = `${(monthlyBrandDeals * ETB_RATE).toFixed(0)} ETB`;
+      
+      document.getElementById('monthly-total-revenue').textContent = `$${monthlyTotal.toFixed(0)}`;
+      document.getElementById('monthly-total-local').textContent = `${(monthlyTotal * ETB_RATE).toFixed(0)} ETB`;
+      
+      document.getElementById('annual-revenue').textContent = `$${annualRevenue.toFixed(0)}/year`;
+      document.getElementById('annual-local').textContent = `${(annualRevenue * ETB_RATE).toFixed(0)} ETB/year`;
+      
+      // Growth projections
+      const month3 = monthlyTotal * Math.pow(1.1, 3);
+      const month6 = monthlyTotal * Math.pow(1.1, 6);
+      const month12 = monthlyTotal * Math.pow(1.1, 12);
+      
+      document.getElementById('month-3-revenue').textContent = `$${month3.toFixed(0)}`;
+      document.getElementById('month-3-local').textContent = `${(month3 * ETB_RATE).toFixed(0)} ETB`;
+      document.getElementById('month-6-revenue').textContent = `$${month6.toFixed(0)}`;
+      document.getElementById('month-6-local').textContent = `${(month6 * ETB_RATE).toFixed(0)} ETB`;
+      document.getElementById('month-12-revenue').textContent = `$${month12.toFixed(0)}`;
+      document.getElementById('month-12-local').textContent = `${(month12 * ETB_RATE).toFixed(0)} ETB`;
+      
+      document.getElementById('revenue-results').classList.remove('hidden');
+    }
+
+    // Calculate Brand Price
+    function calculateBrandPrice() {
+      const followers = parseInt(document.getElementById('brand-followers').value);
+      
+      let priceMin, priceMax;
+      if (followers < 10000) {
+        priceMin = 50; priceMax = 200;
+      } else if (followers < 50000) {
+        priceMin = 200; priceMax = 500;
+      } else if (followers < 100000) {
+        priceMin = 500; priceMax = 1000;
+      } else if (followers < 500000) {
+        priceMin = 1000; priceMax = 3000;
+      } else {
+        priceMin = 3000; priceMax = 10000;
+      }
+      
+      document.getElementById('brand-price-range').textContent = `$${priceMin} - $${priceMax}`;
+      document.getElementById('brand-price-local').textContent = `${(priceMin * ETB_RATE).toFixed(0)} - ${(priceMax * ETB_RATE).toFixed(0)} ETB`;
+      
+      const avgPrice = (priceMin + priceMax) / 2;
+      document.getElementById('single-post-price').textContent = `$${avgPrice.toFixed(0)}`;
+      document.getElementById('story-price').textContent = `$${(avgPrice * 0.4).toFixed(0)}`;
+      document.getElementById('video-price').textContent = `$${(avgPrice * 1.5).toFixed(0)}`;
+      document.getElementById('campaign-price').textContent = `$${(avgPrice * 2.5).toFixed(0)}`;
+      
+      document.getElementById('brand-pricing').classList.remove('hidden');
+    }
+
+    // Generate Pitch Email
+    function generatePitchEmail() {
+      const brandName = document.getElementById('pitch-brand-name').value.trim() || '[Brand Name]';
+      const niche = document.getElementById('pitch-niche').value.trim() || '[Your Niche]';
+      const creatorName = window.elementSdk?.config?.brand_name || defaultConfig.brand_name;
+      
+      const email = `Subject: Partnership Opportunity - ${creatorName} x ${brandName}\n\n` +
+        `Dear ${brandName} Team,\n\n` +
+        `I hope this email finds you well. My name is [Your Name], and I'm the creator behind ${creatorName}, ` +
+        `a social media presence focused on ${niche} with a highly engaged Ethiopian and East African audience.\n\n` +
+        `I've been following ${brandName}'s work and believe there's a great synergy between your brand values ` +
+        `and my audience's interests. I'd love to explore a partnership opportunity.\n\n` +
+        `AUDIENCE OVERVIEW:\n` +
+        `• Platform: ${selectedPlatform.charAt(0).toUpperCase() + selectedPlatform.slice(1)}\n` +
+        `• Followers: [Your follower count]\n` +
+        `• Average Engagement Rate: [Your engagement %]\n` +
+        `• Primary Location: Ethiopia 🇪🇹 & East Africa\n` +
+        `• Demographics: [Age range, interests]\n\n` +
+        `COLLABORATION OPTIONS:\n` +
+        `✓ Sponsored Post - Feature ${brandName} in authentic content\n` +
+        `✓ Product Review - Honest review to my engaged audience\n` +
+        `✓ Campaign Package - Multiple touchpoints for maximum impact\n` +
+        `✓ Giveaway/Contest - Drive engagement and brand awareness\n\n` +
+        `WHAT YOU GET:\n` +
+        `• Professional content creation\n` +
+        `• Full usage rights for marketing\n` +
+        `• Detailed analytics report\n` +
+        `• Authentic connection with Ethiopian/East African market\n\n` +
+        `INVESTMENT:\n` +
+        `I offer flexible partnership packages starting from [Your rate]. ` +
+        `Payment can be arranged via Telebirr, M-Pesa, or bank transfer.\n\n` +
+        `I'd love to schedule a brief call to discuss how we can create value together. ` +
+        `Are you available for a 15-minute chat this week?\n\n` +
+        `Looking forward to hearing from you!\n\n` +
+        `Best regards,\n` +
+        `[Your Name]\n` +
+        `${creatorName}\n` +
+        `Email: [Your Email]\n` +
+        `Phone: [Your Phone]\n` +
+        `${selectedPlatform.charAt(0).toUpperCase() + selectedPlatform.slice(1)}: @[Your Handle]`;
+      
+      document.getElementById('pitch-email-content').textContent = email;
+      document.getElementById('pitch-result').classList.remove('hidden');
+    }
+
+    // Copy Pitch Email
+    function copyPitchEmail() {
+      const email = document.getElementById('pitch-email-content').textContent;
+      navigator.clipboard.writeText(email).then(() => {
+        showToast('📧 Pitch email copied! Send it to brands!', 'success');
+      }).catch(() => {
+        showToast('Failed to copy', 'error');
+      });
+    }
+
+    // Video Script Functions
+    async function generateVideoScript(event) {
+      event.preventDefault();
+
+      const btn = document.getElementById('video-btn');
+      btn.disabled = true;
+      btn.innerHTML = '<div class="loader"></div>Generating Video Script...';
+
+      const topic = document.getElementById('video-topic-input').value.trim();
+      const platform = document.getElementById('video-platform').value;
+
+      setTimeout(() => {
+        const script = createVideoScript(topic, selectedDuration, platform);
+        const earnings = calculateVideoEarnings(platform);
+        
+        currentVideoScript = {
+          script,
+          topic,
+          duration: selectedDuration,
+          platform,
+          earnings
+        };
+
+        displayVideoScript(script, earnings);
+
+        btn.disabled = false;
+        btn.innerHTML = '🎬 Generate Money-Making Video Script';
+      }, 1800);
+    }
+
+    function calculateVideoEarnings(platform) {
+      const cpm = platformCPM[platform];
+      const avgCPM = (cpm.min + cpm.max) / 2;
+      
+      return {
+        earn10k: ((10000 / 1000) * avgCPM).toFixed(2),
+        earn100k: ((100000 / 1000) * avgCPM).toFixed(2),
+        earn1m: ((1000000 / 1000) * avgCPM).toFixed(2)
+      };
+    }
+
+    function createVideoScript(topic, duration, platform) {
+      const brandName = (window.elementSdk?.config?.brand_name || defaultConfig.brand_name);
+      const seconds = { '15sec': 15, '30sec': 30, '60sec': 60, '3min': 180 }[duration];
+      
+      let script = `🎬 MONEY-MAKING VIDEO SCRIPT: ${topic}\n`;
+      script += `⏱️ Duration: ${duration.toUpperCase()}\n`;
+      script += `📱 Platform: ${platform.toUpperCase()}\n`;
+      script += `💰 Earnings Potential: HIGH\n`;
+      script += `${'='.repeat(50)}\n\n`;
+
+      script += `[0-3 SEC] 🎣 HOOK (CRITICAL!):\n`;
+      script += `"STOP! This will change how you make money!"\n`;
+      script += `[Show money/success visual]\n\n`;
+
+      script += `[3-8 SEC] 💡 VALUE PROMISE:\n`;
+      script += `"I'm about to show you ${topic} - `;
+      script += `this made me $XXX last month!"\n`;
+      script += `[Show proof/results]\n\n`;
+
+      const mainEnd = seconds - 7;
+      script += `[8-${mainEnd} SEC] 📚 MAIN CONTENT:\n`;
+      
+      if (seconds >= 60) {
+        script += `Point 1: The Problem\n`;
+        script += `"Most people struggle with ${topic}..."\n`;
+        script += `[Relate to audience pain]\n\n`;
+        script += `Point 2: The Solution\n`;
+        script += `"Here's what actually works..."\n`;
+        script += `[Deliver value]\n\n`;
+        script += `Point 3: Proof It Works\n`;
+        script += `"I tested this in Ethiopia/East Africa..."\n`;
+        script += `[Show results]\n\n`;
+      } else {
+        script += `"Here's the secret: [Key insight about ${topic}]"\n`;
+        script += `[Quick demonstration]\n`;
+        script += `"This works especially well in East Africa!"\n\n`;
+      }
+
+      script += `[${mainEnd}-${seconds} SEC] 🎯 STRONG CTA:\n`;
+      script += `"Follow ${brandName} for more money tips!\n`;
+      script += `Comment 'MONEY' for the full guide!\n`;
+      if (platform === 'youtube') {
+        script += `Subscribe for daily money-making content!\n`;
+      }
+      script += `Share this with someone who needs it!"\n`;
+      script += `[End with ${brandName} logo + 🇪🇹]\n\n`;
+
+      script += `${'='.repeat(50)}\n`;
+      script += `💰 MONETIZATION TIPS:\n`;
+      script += `• Add affiliate links in description\n`;
+      script += `• Mention sponsor if applicable\n`;
+      script += `• Tease paid course/product\n`;
+      script += `• Build email list via link\n`;
+      script += `• Cross-promote other platforms\n\n`;
+
+      script += `🎥 PRODUCTION CHECKLIST:\n`;
+      script += `✓ Trending Ethiopian music\n`;
+      script += `✓ Captions/subtitles (increases watch time)\n`;
+      script += `✓ Good lighting (natural light is free)\n`;
+      script += `✓ Clear audio (phone mic is fine)\n`;
+      script += `✓ Text overlays for key points\n`;
+      script += `✓ Post ${platform === 'tiktok' ? '3x daily' : platform === 'youtube' ? '2x weekly' : 'daily'}\n`;
+      script += `✓ Best time: 6-9 PM EAT\n\n`;
+
+      script += generateMonetizationTip(platform, topic);
+
+      return script;
+    }
+
+    function displayVideoScript(script, earnings) {
+      document.getElementById('video-script-text').textContent = script;
+      document.getElementById('video-earn-10k').textContent = `$${earnings.earn10k}`;
+      document.getElementById('video-earn-100k').textContent = `$${earnings.earn100k}`;
+      document.getElementById('video-earn-1m').textContent = `$${earnings.earn1m}`;
+      
+      document.getElementById('video-script-result').classList.remove('hidden');
+      document.getElementById('video-script-result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function copyVideoScript() {
+      if (!currentVideoScript) return;
+      navigator.clipboard.writeText(currentVideoScript.script).then(() => {
+        showToast('🎬 Video script copied!', 'success');
+      }).catch(() => {
+        showToast('Failed to copy', 'error');
+      });
+    }
+
+    async function saveVideoScript() {
+      if (!currentVideoScript) return;
+
+      if (savedPosts.length >= 999) {
+        const limitDiv = document.createElement('div');
+        limitDiv.className = 'fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white p-6 rounded-lg shadow-2xl z-50 border-4 border-red-500 max-w-md';
+        limitDiv.innerHTML = `
+          <h3 class="text-xl font-bold text-red-600 mb-3">⚠️ Storage Limit Reached</h3>
+          <p class="text-gray-700 mb-4">Maximum limit of 999 items reached. Delete some first.</p>
+          <button onclick="this.closest('div').remove()" class="btn-money w-full">Got it</button>
+        `;
+        document.body.appendChild(limitDiv);
+        return;
+      }
+
+      try {
+        const result = await window.dataSdk.create({
+          id: `video-${Date.now()}`,
+          date: new Date().toISOString(),
+          platform: currentVideoScript.platform,
+          content: currentVideoScript.topic,
+          hashtags: '',
+          tone: 'video',
+          type: 'video',
+          saved: true,
+          videoScript: currentVideoScript.script,
+          monetizationTip: '',
+          duration: currentVideoScript.duration,
+          estimatedEarnings: `$${currentVideoScript.earnings.earn10k}-${currentVideoScript.earnings.earn1m}`,
+          brandMatchScore: 0,
+          viralPotential: '0',
+          bestPostTime: '',
+          audienceSize: '',
+          engagementRate: '',
+          affiliateLinks: '',
+          sponsorPitch: ''
+        });
+
+        if (result.isOk) {
+          showToast('💾 Video script saved!', 'success');
+        } else {
+          throw new Error('Failed to save');
+        }
+      } catch (error) {
+        showToast('Failed to save video script', 'error');
+      }
+    }
+
+    // Render Saved Posts
+    function renderSavedPosts() {
+      const container = document.getElementById('saved-posts-list');
+      const noSaved = document.getElementById('no-saved');
+      const savedCount = document.getElementById('saved-count');
+
+      savedCount.textContent = savedPosts.length;
+
+      if (savedPosts.length === 0) {
+        container.innerHTML = '';
+        noSaved.style.display = 'block';
+        return;
+      }
+
+      noSaved.style.display = 'none';
+      container.innerHTML = savedPosts.map(post => {
+        const platformIcon = { instagram: '📷', tiktok: '🎵', youtube: '▶️', twitter: '🐦', linkedin: '💼', facebook: '👥' }[post.platform] || '📱';
+        
+        if (post.type === 'video') {
+          return `
+            <div class="card p-5 mb-4">
+              <div class="flex justify-between items-start mb-3">
+                <div class="flex items-center gap-3">
+                  <span class="text-3xl">🎬</span>
+                  <div>
+                    <div class="font-bold text-gray-800">Video Script - ${post.platform}</div>
+                    <div class="text-xs text-gray-500">${formatDate(post.date)}</div>
+                    <div class="text-sm text-green-600 font-semibold mt-1">💰 ${post.estimatedEarnings || 'N/A'}</div>
+                  </div>
+                </div>
+                <button onclick="deletePost('${post.__backendId}')" class="text-red-600 hover:text-red-800 text-xl">🗑️</button>
+              </div>
+              <p class="text-gray-700 font-semibold mb-3">${post.content}</p>
+              <div class="flex gap-2">
+                <button onclick="copyVideoScriptPost('${post.__backendId}')" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 text-sm flex-1">
+                  📋 Copy Script
+                </button>
+              </div>
+            </div>
+          `;
+        } else {
+          return `
+            <div class="card p-5 mb-4">
+              <div class="flex justify-between items-start mb-3">
+                <div class="flex items-center gap-3">
+                  <span class="text-3xl">${platformIcon}</span>
+                  <div>
+                    <div class="font-bold text-gray-800 capitalize">${post.platform}</div>
+                    <div class="text-xs text-gray-500">${formatDate(post.date)}</div>
+                    <div class="text-sm text-green-600 font-semibold mt-1">💰 ${post.estimatedEarnings || 'N/A'}</div>
+                  </div>
+                </div>
+                <button onclick="deletePost('${post.__backendId}')" class="text-red-600 hover:text-red-800 text-xl">🗑️</button>
+              </div>
+              <p class="text-gray-700 mb-3 whitespace-pre-wrap">${post.content.substring(0, 200)}${post.content.length > 200 ? '...' : ''}</p>
+              <div class="flex gap-2">
+                <button onclick="copyPostContent('${post.__backendId}')" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 text-sm flex-1">
+                  📋 Copy
+                </button>
+              </div>
+            </div>
+          `;
+        }
+      }).join('');
+    }
+
+    function updateTotalEarnings() {
+      const total = savedPosts.reduce((sum, post) => {
+        if (post.estimatedEarnings) {
+          const match = post.estimatedEarnings.match(/\$(\d+)-\$(\d+)/);
+          if (match) {
+            return sum + (parseInt(match[1]) + parseInt(match[2])) / 2;
+          }
+        }
+        return sum;
+      }, 0);
+      
+      document.getElementById('total-earnings-saved').textContent = `$${total.toFixed(0)}`;
+    }
+
+    function copyPostContent(backendId) {
+      const post = savedPosts.find(p => p.__backendId === backendId);
+      if (!post) return;
+
+      const fullContent = post.content + '\n\n' + post.hashtags;
+      navigator.clipboard.writeText(fullContent).then(() => {
+        showToast('📋 Copied!', 'success');
+      }).catch(() => {
+        showToast('Failed to copy', 'error');
+      });
+    }
+
+    function copyVideoScriptPost(backendId) {
+      const post = savedPosts.find(p => p.__backendId === backendId);
+      if (!post || !post.videoScript) return;
+
+      navigator.clipboard.writeText(post.videoScript).then(() => {
+        showToast('🎬 Script copied!', 'success');
+      }).catch(() => {
+        showToast('Failed to copy', 'error');
+      });
+    }
+
+    async function deletePost(backendId) {
+      const post = savedPosts.find(p => p.__backendId === backendId);
+      if (!post) return;
+
+      const confirmDiv = document.createElement('div');
+      confirmDiv.className = 'fixed bottom-4 right-4 bg-white p-4 rounded-lg shadow-2xl z-50 border-2 border-red-500 max-w-sm';
+      confirmDiv.innerHTML = `
+        <p class="font-semibold mb-3">Delete this ${post.type === 'video' ? 'video script' : 'post'}?</p>
+        <div class="flex gap-2">
+          <button onclick="confirmDeletePost('${backendId}')" class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 flex-1">
+            Delete
+          </button>
+          <button onclick="this.closest('div').remove()" class="bg-gray-300 px-4 py-2 rounded hover:bg-gray-400 flex-1">
+            Cancel
+          </button>
+        </div>
+      `;
+      document.body.appendChild(confirmDiv);
+    }
+
+    async function confirmDeletePost(backendId) {
+      const post = savedPosts.find(p => p.__backendId === backendId);
+      if (!post) return;
+
+      try {
+        const result = await window.dataSdk.delete(post);
+        if (result.isOk) {
+          showToast('🗑️ Deleted!', 'success');
+        } else {
+          throw new Error('Failed to delete');
+        }
+      } catch (error) {
+        showToast('Failed to delete', 'error');
+      }
+
+      document.querySelectorAll('.fixed.bottom-4').forEach(el => el.remove());
+    }
+
+    function formatDate(dateString) {
+      return new Date(dateString).toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+    }
+
+    function showToast(message, type = 'info') {
+      const toast = document.createElement('div');
+      toast.className = `toast ${type}`;
+      toast.textContent = message;
+      document.body.appendChild(toast);
+      
+      setTimeout(() => toast.classList.add('show'), 100);
+      setTimeout(() => {
+        toast.classList.remove('show');
+        setTimeout(() => toast.remove(), 300);
+      }, 3000);
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9aeea403d5e48a61',t:'MTc2NTg5MjkzMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
